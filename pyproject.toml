@@ -1,0 +1,17 @@
+[project]
+name = "enterprise-ai-fde-capstone"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=3.6.1",
+    "mcp[cli]>=2.3.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
